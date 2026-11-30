@@ -1,5 +1,0 @@
-TokenEconomics/
-    .env
-    budget.py
-    test_budget.py
-    requirements.txt
